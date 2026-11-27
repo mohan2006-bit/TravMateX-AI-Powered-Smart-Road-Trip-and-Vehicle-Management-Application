@@ -1,0 +1,64 @@
+name: travmatex
+description: AI-powered Smart Road Trip Companion
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.12.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Firebase
+  firebase_core: ^4.0.0
+  firebase_auth: ^6.0.0
+  cloud_firestore: ^6.0.0
+
+  # Authentication
+  google_sign_in: ^6.3.0
+
+  # Local Settings
+  shared_preferences: ^2.5.3
+
+  # App Information
+  package_info_plus: ^10.2.1
+
+  # URL Launcher
+  url_launcher: ^6.3.2
+
+  # UUID
+  uuid: ^4.5.1
+
+  # Charts
+  fl_chart: ^1.2.0
+
+  # Google Maps
+  google_maps_flutter: ^2.18.0
+
+  # Device Location
+  geolocator: ^14.0.3
+
+  # HTTP (Required for Routes API)
+  http: ^1.5.0
+
+  # Voice navigation
+  flutter_tts: ^4.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/logos/
+    - assets/icons/
+    - assets/onboarding/
